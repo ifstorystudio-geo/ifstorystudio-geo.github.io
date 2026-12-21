@@ -1,7 +1,4 @@
 {
   "updated": "2026-12-21",
-  "posts": [
-    {"id":"test-1","episode":"EP.99","title":"임시 렌더링 점검 글 A","summary":"임시 테스트 데이터입니다. 곧 지워집니다.","category":"자연지리","tags":["테스트","하천"],"date":"2026-12-21","status":"published","url":"posts/ep01-amazon.html","cover":"assets/img/cover-ep01-amazon.svg"},
-    {"id":"test-2","episode":"EP.98","title":"임시 렌더링 점검 글 B","summary":"임시 테스트 데이터입니다. 곧 지워집니다.","category":"지정학","tags":["테스트"],"date":"2026-12-20","status":"published","url":"posts/ep01-amazon.html","cover":"assets/img/cover-ep01-amazon.svg"}
-  ]
+  "posts": []
 }
