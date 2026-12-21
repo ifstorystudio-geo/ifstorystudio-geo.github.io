@@ -103,7 +103,8 @@
 
 /* ---------- reset ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+[hidden] { display: none !important; }
 body {
   margin: 0;
   background: var(--bg);
@@ -977,12 +978,14 @@ button { font: inherit; color: inherit; }
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .wrap { padding: 0 18px; }
-  .header-inner { height: 60px; gap: 10px; }
+  .header-inner { height: 60px; gap: 8px; }
+  .brand { gap: 9px; }
   .brand-sub { display: none; }
-  .brand-name { font-size: 0.9rem; }
+  .brand-name { font-size: 0.84rem; letter-spacing: 0.08em; }
   .brand-mark { width: 30px; height: 30px; }
-  .site-nav a { padding: 7px 9px; font-size: 0.85rem; }
-  .theme-toggle { width: 36px; height: 36px; }
+  .site-nav { gap: 2px; }
+  .site-nav a { padding: 6px 7px; font-size: 0.82rem; }
+  .theme-toggle { width: 34px; height: 34px; }
   .hero { padding: 44px 0 36px; }
   .hero h1 { font-size: clamp(1.85rem, 9vw, 2.35rem); }
   .hero h1 .br-wide { display: none; }
@@ -998,8 +1001,18 @@ button { font: inherit; color: inherit; }
 }
 
 @media (max-width: 380px) {
+  .header-inner { gap: 6px; }
+  .brand { gap: 7px; }
+  .brand-name { font-size: 0.78rem; letter-spacing: 0.05em; }
+  .brand-mark { width: 26px; height: 26px; }
   .site-nav { gap: 0; }
-  .site-nav a { padding: 6px 7px; font-size: 0.8rem; }
+  .site-nav a { padding: 5px 5px; font-size: 0.78rem; }
+  .theme-toggle { width: 32px; height: 32px; }
+}
+
+@media (max-width: 340px) {
+  .site-nav a[href$="#topics"],
+  .site-nav a[href$="#about"] { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
