@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<!--
+  IFSTORY GEO — 새 에피소드 글 템플릿 (posts/_template.html)
+  사용법:
+    1. 이 파일을 posts/ep02-원하는-영문-slug.html 로 복사합니다.
+    2. 아래 {{...}} 자리표시자를 모두 바꿉니다.
+    3. data/posts.json 의 "posts" 배열 맨 위에 같은 글이의 항목을 추가합니다.
+    4. 커밋·푸시 후 1~2분 뒤 https://ifstorystudio-geo.github.io/posts/ep02-... 가 열립니다.
+  자세한 설명은 저장소 루트의 README.md를 보세요.
+-->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{TITLE}} | {{EPISODE}} · IFSTORY GEO</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="theme-color" content="#0b5a4d">
+  <link rel="canonical" href="https://ifstorystudio-geo.github.io/posts/{{SLUG}}.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+
+  <meta property="og:site_name" content="IFSTORY GEO">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="{{TITLE}} | {{EPISODE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="https://ifstorystudio-geo.github.io/posts/{{SLUG}}.html">
+  <meta property="og:image" content="https://ifstorystudio-geo.github.io/{{COVER}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}} | {{EPISODE}}">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ifstorygeo-theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+</head>
+<body class="page-post">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="IFSTORY GEO 홈">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#063b35"/>
+              <stop offset="1" stop-color="#0d5a4e"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="url(#bm)"/>
+          <circle cx="46" cy="18" r="7" fill="#ffe2a6"/>
+          <path d="M 12 54 C 20 42 32 44 32 34 C 32 25 22 24 26 16 C 28 12 34 12 38 10" fill="none" stroke="#9be9d9" stroke-width="4.5" stroke-linecap="round"/>
+          <ellipse cx="32" cy="32" rx="23" ry="23" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">IFSTORY GEO</span>
+          <span class="brand-sub">지구·기후·지정학 아카이브</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="../index.html#archive">아카이브</a>
+        <a href="../index.html#topics">주제</a>
+        <a href="../index.html#about">소개</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="다크 모드로 전환" title="다크 모드로 전환">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article">
+      <header class="article-header">
+        <div class="wrap article-wrap">
+          <nav class="breadcrumb" aria-label="문서 경로">
+            <a href="../index.html">아카이브</a>
+            <span aria-hidden="true">/</span>
+            <span>{{EPISODE}}</span>
+          </nav>
+
+          <div class="meta-row">
+            <span class="chip chip-warm">{{CATEGORY}}</span>
+            <span class="meta">{{DATE}}</span>
+          </div>
+
+          <h1>{{TITLE}}</h1>
+          <p class="article-lede">{{LEDE}}</p>
+          <p class="article-byline">{{EPISODE}} · {{SOURCE_CITATION}}</p>
+        </div>
+      </header>
+
+      <div class="wrap article-wrap article-body">
+        <figure class="article-cover">
+          <img src="../{{COVER}}" alt="{{COVER_ALT}}" width="800" height="600">
+        </figure>
+
+        <div class="notice">
+          <strong>이 편의 핵심</strong>
+          {{KEY_TAKEAWAY}}
+        </div>
+
+        <h2>왜 이 이야기를 다루나</h2>
+        <p>{{BODY_INTRO}}</p>
+        <ul>
+          <li>{{POINT_1}}</li>
+          <li>{{POINT_2}}</li>
+          <li>{{POINT_3}}</li>
+        </ul>
+
+        <h2>논문이 실제로 말한 것</h2>
+        <p>{{BODY_EVIDENCE}}</p>
+
+        <div class="fact-grid">
+          <div class="fact">
+            <span class="fact-k">{{FACT_1_K}}</span>
+            <span class="fact-v">{{FACT_1_V}}</span>
+            <span class="fact-note">{{FACT_1_NOTE}}</span>
+          </div>
+          <div class="fact">
+            <span class="fact-k">{{FACT_2_K}}</span>
+            <span class="fact-v">{{FACT_2_V}}</span>
+            <span class="fact-note">{{FACT_2_NOTE}}</span>
+          </div>
+          <div class="fact">
+            <span class="fact-k">{{FACT_3_K}}</span>
+            <span class="fact-v">{{FACT_3_V}}</span>
+            <span class="fact-note">{{FACT_3_NOTE}}</span>
+          </div>
+        </div>
+
+        <!-- 원문 인용이 필요하면 아래 figure를 사용하세요 (없으면 통째로 삭제). -->
+        <figure class="quote-card">
+          <blockquote lang="en">{{QUOTE_EN}}</blockquote>
+          <figcaption>— {{QUOTE_SOURCE}}</figcaption>
+        </figure>
+
+        <h2>참고 논문</h2>
+        <div class="citation-card">
+          <p>
+            <span class="cite-title">{{PAPER_TITLE}}</span><br>
+            {{PAPER_AUTHORS}}<br>
+            {{PAPER_JOURNAL}} ({{PAPER_YEAR}})
+          </p>
+          <p class="cite-links">
+            <a href="{{PAPER_URL}}" target="_blank" rel="noopener noreferrer">논문 원문 보기 ↗</a>
+            <a href="{{PAPER_DOI_URL}}" target="_blank" rel="noopener noreferrer">DOI: {{PAPER_DOI}} ↗</a>
+            <a href="{{YOUTUBE_URL}}" target="_blank" rel="noopener noreferrer">유튜브 쇼츠 보기 ↗</a>
+          </p>
+        </div>
+
+        <nav class="article-nav" aria-label="글 이동">
+          <a href="../index.html">← 아카이브로 돌아가기</a>
+          <a href="../index.html#archive">다른 글 보기</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand-row">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0b5146"/>
+          <circle cx="46" cy="18" r="7" fill="#ffe2a6"/>
+          <path d="M 12 54 C 20 42 32 44 32 34 C 32 25 22 24 26 16 C 28 12 34 12 38 10" fill="none" stroke="#9be9d9" stroke-width="4.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">IFSTORY GEO</span>
+          <span class="brand-sub">Nature·Science 논문과 데이터로 읽는 지구·기후·지정학 아카이브</span>
+        </span>
+      </div>
+      <p class="footer-note">
+        인용된 논문과 자료의 저작권은 각 저자와 출판사에 있습니다. 이 아카이브의 해설과 요약은 원문에 대한 출처 표기와 함께 제공됩니다.
+      </p>
+      <div class="footer-meta">
+        <span>ifstorystudio-geo.github.io</span>
+        <span>© <span id="year">2026</span> IFSTORY GEO</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>
