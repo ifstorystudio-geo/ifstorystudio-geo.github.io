@@ -12,9 +12,9 @@ Nature·Science 논문과 데이터로 읽는 지구·기후·지정학 아카�
 ## 폴더 구조
 
 ```
-index.html                  홈 (소개 · 곧 올라올 첫 편 프리뷰 카드 · 주제 영역 · 아카이브 목록)
+index.html                  홈 (소개 · EP.01 카드 · 주제 영역 · 아카이브 목록)
 posts/
-  ep01-amazon.html          EP.01 〈만약 아마존 강이 없다면?〉 프리뷰 페이지
+  ep01-amazon.html          EP.01 〈만약 아마존 강이 사라진다면?〉 정식 글 (2026-12-22 공개)
   _template.html            새 에피소드 글 템플릿 (아래 사용법 참고)
 data/
   posts.json                아카이브 목록 데이터 (홈의 '논문 아카이브' 격자와 필터를 렌더링)
@@ -68,7 +68,7 @@ robots.txt · sitemap.xml
 - `cover`는 홈 기준 상대경로 (`assets/img/...`). 비워 두면 썸네일 없이 카드만 표시된다.
 - `youtube`는 지금 UI에 쓰지 않지만 기록용으로 남겨 둔다.
 
-### 3. EP.01 공개 전환
+### 3. EP.01 공개 전환 (2026-12-22 완료)
 EP.01 쇼츠가 공개되면:
 
 1. `posts/ep01-amazon.html`의 "공개 예정 프리뷰" `notice` 박스와 `COMING SOON` 칩을
