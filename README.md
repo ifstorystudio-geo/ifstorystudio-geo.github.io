@@ -4,7 +4,7 @@
 **Repo:** https://github.com/ifstorystudio-geo/ifstorystudio-geo.github.io
 
 Nature·Science 논문과 데이터로 읽는 지구·기후·지정학 아카이브. 쇼츠 에피소드가 나올 때마다
-같은 번호의 논문 정리 글을 `posts/`에 추가하고, 유튜브 고정댓글에는 해당 글의 URL을 건다.
+같은 번호의 논문 정리 글을 `posts/`에 추가하고, 유튜브 고정 댓글에는 해당 글의 URL을 건다.
 
 - 호스팅: GitHub Pages (main 브랜치 루트 `/`, 정적 HTML · `.nojekyll` 사용)
 - 빌드 도구 없음: 순수 HTML/CSS/JS. 파일을 커밋·푸시하면 1~2분 안에 배포된다.
@@ -88,7 +88,7 @@ gh api repos/ifstorystudio-geo/ifstorystudio-geo.github.io/pages --jq '.status'
 curl -s -o /dev/null -w "%{http_code}\n" https://ifstorystudio-geo.github.io/posts/ep02-wetland-tipping.html
 ```
 
-## 유튜브 고정댓글에 꽂는 링크 형식
+## 유튜브 고정 댓글에 꽂는 링크 형식
 
 ```
 https://ifstorystudio-geo.github.io/posts/ep01-amazon.html
